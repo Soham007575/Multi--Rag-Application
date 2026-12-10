@@ -25,7 +25,7 @@ class DocumentChunk(Base):
 
 def create_tables():
     Base.metadata.create_all(bind=engine)
-    print("Document chunks table created successfully!")
+    print("Documents chunk table created successfully!")
 
 
 if __name__ == "__main__":
